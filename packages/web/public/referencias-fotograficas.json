@@ -1,0 +1,437 @@
+{
+  "notice": "Imágenes localizadas mediante búsqueda de imágenes. No se acredita licencia comercial ni autoría. El nombre de la consulta no garantiza procedencia de Unsplash.",
+  "products": [
+    {
+      "id": "p-0-0",
+      "image": "/images/products/napoleon-mille-feuille-cake_0.webp",
+      "searchQuery": "napoleon mille feuille cake",
+      "searchResultFile": "napoleon-mille-feuille-cake_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-0-1",
+      "image": "/images/products/skazka-russian-cake_1.webp",
+      "searchQuery": "skazka russian cake",
+      "searchResultFile": "skazka-russian-cake_1.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-0-2",
+      "image": "/images/products/medovik-cake-unsplash_0.webp",
+      "searchQuery": "medovik cake unsplash",
+      "searchResultFile": "medovik-cake-unsplash_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-0-3",
+      "image": "/images/products/kiev-cake_2.webp",
+      "searchQuery": "kiev cake",
+      "searchResultFile": "kiev-cake_2.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-0-4",
+      "image": "/images/products/ptichye-moloko-cake_1.webp",
+      "searchQuery": "ptichye moloko cake",
+      "searchResultFile": "ptichye-moloko-cake_1.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-0-5",
+      "image": "/images/products/opera-cake_2.webp",
+      "searchQuery": "opera cake",
+      "searchResultFile": "opera-cake_2.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-0-6",
+      "image": "/images/products/strawberry-vanilla-cake_0.webp",
+      "searchQuery": "strawberry vanilla cake",
+      "searchResultFile": "strawberry-vanilla-cake_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-0-7",
+      "image": "/images/products/pistachio-raspberry-cake_1.webp",
+      "searchQuery": "pistachio raspberry cake",
+      "searchResultFile": "pistachio-raspberry-cake_1.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-0-8",
+      "image": "/images/products/chocolate-caramel-cake_0.webp",
+      "searchQuery": "chocolate caramel cake",
+      "searchResultFile": "chocolate-caramel-cake_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-0-9",
+      "image": "/images/products/raffaello-cake_3.webp",
+      "searchQuery": "raffaello cake",
+      "searchResultFile": "raffaello-cake_3.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-0-10",
+      "image": "/images/products/karpatka-cake_2.webp",
+      "searchQuery": "karpatka cake",
+      "searchResultFile": "karpatka-cake_2.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-1-0",
+      "image": "/images/products/plum-cake_0.webp",
+      "searchQuery": "plum cake",
+      "searchResultFile": "plum-cake_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-1-1",
+      "image": "/images/products/medovik-cake-unsplash_0.webp",
+      "searchQuery": "medovik cake unsplash",
+      "searchResultFile": "medovik-cake-unsplash_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-1-2",
+      "image": "/images/products/napoleon-mille-feuille-cake_0.webp",
+      "searchQuery": "napoleon mille feuille cake",
+      "searchResultFile": "napoleon-mille-feuille-cake_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-1-3",
+      "image": "/images/products/strawberry-vanilla-cake_0.webp",
+      "searchQuery": "strawberry vanilla cake",
+      "searchResultFile": "strawberry-vanilla-cake_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-1-4",
+      "image": "/images/products/pistachio-raspberry-cake_1.webp",
+      "searchQuery": "pistachio raspberry cake",
+      "searchResultFile": "pistachio-raspberry-cake_1.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-2-0",
+      "image": "/images/products/snickers-pastry_3.webp",
+      "searchQuery": "snickers pastry",
+      "searchResultFile": "snickers-pastry_3.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-2-1",
+      "image": "/images/products/paris-brest-pastry_0.webp",
+      "searchQuery": "paris brest pastry",
+      "searchResultFile": "paris-brest-pastry_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-2-2",
+      "image": "/images/products/raspberry-macaron-pastry_1.webp",
+      "searchQuery": "raspberry macaron pastry",
+      "searchResultFile": "raspberry-macaron-pastry_1.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-3-0",
+      "image": "/images/products/classic-cheesecake-slice_0.webp",
+      "searchQuery": "classic cheesecake slice",
+      "searchResultFile": "classic-cheesecake-slice_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-3-1",
+      "image": "/images/products/mango-passion-fruit-cheesecake_0.webp",
+      "searchQuery": "mango passion fruit cheesecake",
+      "searchResultFile": "mango-passion-fruit-cheesecake_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-3-2",
+      "image": "/images/products/pistachio-cheesecake_0.webp",
+      "searchQuery": "pistachio cheesecake",
+      "searchResultFile": "pistachio-cheesecake_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-3-3",
+      "image": "/images/products/caramel-cheesecake_1.webp",
+      "searchQuery": "caramel cheesecake",
+      "searchResultFile": "caramel-cheesecake_1.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-4-0",
+      "image": "/images/products/tiramisu-dessert_0.webp",
+      "searchQuery": "tiramisu dessert",
+      "searchResultFile": "tiramisu-dessert_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-4-1",
+      "image": "/images/products/lemon-tiramisu_2.webp",
+      "searchQuery": "lemon tiramisu",
+      "searchResultFile": "lemon-tiramisu_2.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-5-0",
+      "image": "/images/products/brownies_3.webp",
+      "searchQuery": "brownies",
+      "searchResultFile": "brownies_3.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-5-1",
+      "image": "/images/products/pirozhnoe-russian-pastries-dessert_0.webp",
+      "searchQuery": "pirozhnoe russian pastries dessert",
+      "searchResultFile": "pirozhnoe-russian-pastries-dessert_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-5-2",
+      "image": "/images/products/eclair-pastry_3.webp",
+      "searchQuery": "eclair pastry",
+      "searchResultFile": "eclair-pastry_3.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-5-3",
+      "image": "/images/products/macarons-pastel-plate-unsplash_3.webp",
+      "searchQuery": "macarons pastel plate unsplash",
+      "searchResultFile": "macarons-pastel-plate-unsplash_3.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-5-4",
+      "image": "/images/products/chocolate-chip-cookies_0.webp",
+      "searchQuery": "chocolate chip cookies",
+      "searchResultFile": "chocolate-chip-cookies_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-5-5",
+      "image": "/images/products/modern-entremet-mousse-cake_1.webp",
+      "searchQuery": "modern entremet mousse cake",
+      "searchResultFile": "modern-entremet-mousse-cake_1.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-6-0",
+      "image": "/images/products/almond-blueberry-muffins_3.webp",
+      "searchQuery": "almond blueberry muffins",
+      "searchResultFile": "almond-blueberry-muffins_3.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-6-1",
+      "image": "/images/products/red-velvet-muffins_0.webp",
+      "searchQuery": "red velvet muffins",
+      "searchResultFile": "red-velvet-muffins_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-6-2",
+      "image": "/images/products/chocolate-muffins_4.webp",
+      "searchQuery": "chocolate muffins",
+      "searchResultFile": "chocolate-muffins_4.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-6-3",
+      "image": "/images/products/decorated-cupcakes_4.webp",
+      "searchQuery": "decorated cupcakes",
+      "searchResultFile": "decorated-cupcakes_4.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-7-0",
+      "image": "/images/products/brioche-buns_4.webp",
+      "searchQuery": "brioche buns",
+      "searchResultFile": "brioche-buns_4.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-7-1",
+      "image": "/images/products/croissant-plate-unsplash_2.webp",
+      "searchQuery": "croissant plate unsplash",
+      "searchResultFile": "croissant-plate-unsplash_2.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-7-2",
+      "image": "/images/products/mille-feuille-pastry_1.webp",
+      "searchQuery": "mille feuille pastry",
+      "searchResultFile": "mille-feuille-pastry_1.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-7-3",
+      "image": "/images/products/rose-shaped-buns_0.webp",
+      "searchQuery": "rose shaped buns",
+      "searchResultFile": "rose-shaped-buns_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-7-4",
+      "image": "/images/products/poppy-seed-roll-pastry_0.webp",
+      "searchQuery": "poppy seed roll pastry",
+      "searchResultFile": "poppy-seed-roll-pastry_0.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-8-0",
+      "image": "/images/products/qutab-meat_2.webp",
+      "searchQuery": "qutab meat",
+      "searchResultFile": "qutab-meat_2.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-8-1",
+      "image": "/images/products/qutab-greens_1.webp",
+      "searchQuery": "qutab greens",
+      "searchResultFile": "qutab-greens_1.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-8-2",
+      "image": "/images/products/qutab-cheese_1.webp",
+      "searchQuery": "qutab cheese",
+      "searchResultFile": "qutab-cheese_1.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-8-3",
+      "image": "/images/products/toast-breakfast_1.webp",
+      "searchQuery": "toast breakfast",
+      "searchResultFile": "toast-breakfast_1.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-8-4",
+      "image": "/images/products/crepes-meat-filling_1.webp",
+      "searchQuery": "crepes meat filling",
+      "searchResultFile": "crepes-meat-filling_1.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-8-5",
+      "image": "/images/products/crepes-cottage-cheese_1.webp",
+      "searchQuery": "crepes cottage cheese",
+      "searchResultFile": "crepes-cottage-cheese_1.png",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-8-6",
+      "image": "/images/products/crepes-liver-filling_6.webp",
+      "searchQuery": "crepes liver filling",
+      "searchResultFile": "crepes-liver-filling_6.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-8-7",
+      "image": "/images/products/crepes-chicken-filling_5.webp",
+      "searchQuery": "crepes chicken filling",
+      "searchResultFile": "crepes-chicken-filling_5.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-8-8",
+      "image": "/images/products/healthy-breakfast-bowl_3.webp",
+      "searchQuery": "healthy breakfast bowl",
+      "searchResultFile": "healthy-breakfast-bowl_3.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-8-9",
+      "image": "/images/products/granola-yogurt-bowl_2.webp",
+      "searchQuery": "granola yogurt bowl",
+      "searchResultFile": "granola-yogurt-bowl_2.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-9-0",
+      "image": "/images/products/espresso-coffee-drink-photography-unsplash_7.webp",
+      "searchQuery": "espresso coffee drink photography unsplash",
+      "searchResultFile": "espresso-coffee-drink-photography-unsplash_7.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-9-1",
+      "image": "/images/products/cappuccino-latte-art-drink-unsplash_2.webp",
+      "searchQuery": "cappuccino latte art drink unsplash",
+      "searchResultFile": "cappuccino-latte-art-drink-unsplash_2.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-9-2",
+      "image": "/images/products/hot-latte-coffee-drink-unsplash_3.webp",
+      "searchQuery": "hot latte coffee drink unsplash",
+      "searchResultFile": "hot-latte-coffee-drink-unsplash_3.jpg",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    },
+    {
+      "id": "p-9-3",
+      "image": "/images/products/iced-latte-glass_3.webp",
+      "searchQuery": "iced latte glass",
+      "searchResultFile": "iced-latte-glass_3.png",
+      "usage": "Referencia visual; no fotografía de una elaboración de La Nota Dulce. Receta y formato pendientes.",
+      "license": "No verificada. Sustituir por foto propia o obtener licencia y atribución antes de uso comercial."
+    }
+  ]
+}
